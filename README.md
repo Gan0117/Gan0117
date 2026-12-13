@@ -8,6 +8,7 @@
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-GAN_RUI_EN-4F46E5?style=for-the-badge&logo=cloudflare&logoColor=white)](https://portfolio.ganruien.workers.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-GAN_RUI_EN-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rui-en-gan-44b80b411)
 [![Email](https://img.shields.io/badge/Email-Contact_me-4F46E5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganruien1177@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-GAN_RUI_EN-4F46E5?style=for-the-badge&logo=googledocs&logoColor=white)](./Resume_GANRUIEN.pdf)
