@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| 🎓 **Education** | Bachelor of Software Engineering (Honours), Universiti Teknologi Malaysia · Year 3 · CGPA: 3.97/4.00 |
+| 🎓 **Education** | Bachelor of Software Engineering (Honours), Universiti Teknologi Malaysia · Year 3 (Sep 2024 – Present) · CGPA: 3.97/4.00 |
 | 📍 **Location** | Johor, Malaysia |
 | 💼 **Looking for** | Software Engineering Internship (20 Feb – 21 Mar · One Month) |
 | 🌏 **Languages** | English · Malay · Chinese · Japanese |
@@ -30,7 +30,7 @@
 
 ## 🙋 About Me
 
-Year 3 Software Engineering student at Universiti Teknologi Malaysia (CGPA: 3.97/4.00) with strong interests in full-stack development, fintech, and game development. Averis x Monash Hackathon 2026 Champion with team leadership experience in UTMHackathon 2026, DIGITEX 2026, and CodeNection 2026. Passionate about turning real problems into impactful products, and aspiring to become an experienced software engineer who leads a team building products with a global impact.
+Year 3 Software Engineering student at Universiti Teknologi Malaysia (CGPA: 3.97/4.00) with strong interests in full-stack development, fintech, and game development. Averis x Monash Hackathon 2026 Champion with team leadership experience in UTMHackathon 2026, DIGITEX 2026, and CodeNection 2026. Passionate about turning real problems into impactful products and aspiring to lead a software engineering team with global impact.
 
 ---
 
@@ -68,38 +68,20 @@ Year 3 Software Engineering student at Universiti Teknologi Malaysia (CGPA: 3.97
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>JomParttime</h3>
+      <b>ILMUcode: Jom Bina Hackathon · Dec 2026</b>
+      <p><em>"LinkedIn for Part-Timers in Malaysia"</em> — turns informal event and gig shifts into a verified, portable Work Passport with YTL ILMU AI ComCard & multilingual chat parsing, conflict-free scheduling, live-camera watermarked attendance, and mutual reviews.</p>
+      <p><b>Role:</b> Team Leader<br/>
+      <b>Stack:</b> Next.js · TypeScript · Prisma · Supabase · ILMU AI</p>
+      <a href="https://github.com/Gan0117/JomParttime">View repository →</a> · <a href="https://jom-parttime.vercel.app">Live demo →</a>
+    </td>
+    <td width="50%" valign="top">
       <h3>CityResponder</h3>
       <b>Top 5 Finalist · ZTE Project Nexus · Jul – Oct 2026</b>
       <p>A full-stack IoT emergency dispatch platform fusing smoke/heat sensors and YOLOv8 vision into calibrated fire-confidence scores, with hazard-aware A* routing, ESP32 traffic-light green corridors, React dashboards, and an immutable event-sourced audit ledger.</p>
       <p><b>Role:</b> Team Member<br/>
       <b>Stack:</b> FastAPI · React · TypeScript · MQTT · ESP32 · YOLOv8</p>
       <a href="https://github.com/jiahui-1101/CityResponder">View repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>MouManTAI</h3>
-      <b>AI Operations Layer for Malaysian SMEs · Oct 2026</b>
-      <p>An AI operations layer turning messy multilingual Telegram, WhatsApp, and Email messages into evidence-backed order commitments using Qwen3/GLiNER on RunPod, an OR-Tools CP-SAT optimisation engine, and version-bound human approval.</p>
-      <p><b>Role:</b> Team Member<br/>
-      <b>Stack:</b> FastAPI · React · PostgreSQL · OR-Tools · Qwen3</p>
-      <a href="https://github.com/jiahui-1101/MouManTai">View repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>ReRoute</h3>
-      <b>CodeNection 2026 · Oct 2026</b>
-      <p>A shared group-trip space that plans trips with AI, mediates group decisions, adapts in real time when plans break, splits bills, and preserves trip memories afterwards.</p>
-      <p><b>Role:</b> Team Member<br/>
-      <b>Stack:</b> TypeScript · Supabase · Expo</p>
-      <a href="https://github.com/Gan0117/ReRoute">View repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>TRSE-SME-Tax-Intelligence</h3>
-      <b>UMHackathon 2026 · May 2026</b>
-      <p>An AI-powered financial compliance dashboard built specifically for the Malaysian market.</p>
-      <p><b>Role:</b> Team Member<br/>
-      <b>Stack:</b> Dart · C++ · Supabase</p>
-      <a href="https://github.com/Gan0117/TRSE-SME-Tax-Intelligence">View repository →</a>
     </td>
   </tr>
 </table>
