@@ -20,28 +20,28 @@
 
 | | |
 |---|---|
-| 🎓 **Education** | Bachelor of Software Engineering, Universiti Teknologi Malaysia · Year 3 |
+| 🎓 **Education** | Bachelor of Software Engineering (Honours), Universiti Teknologi Malaysia · Year 3 · CGPA: 3.97/4.00 |
 | 📍 **Location** | Johor, Malaysia |
-| 💼 **Looking for** | Software engineering internship |
-| 🌏 **Languages** | English · Malay · Chinese |
-| ✨ **Interests** | Programming · Illustration · Basketball |
+| 💼 **Looking for** | Software Engineering Internship (20 Feb – 21 Mar · One Month) |
+| 🌏 **Languages** | English · Malay · Chinese · Japanese |
+| ✨ **Interests** | Full-Stack Development · Fintech · Game Development · Illustration · Basketball |
 
 ---
 
 ## 🙋 About Me
 
-Programming enthusiast who loves building solutions that make the world better. Averis x Monash Hackathon 2026 Champion, and team leader at UTMHackathon 2026 and Codenection 2026. Aspiring to become an experienced software engineer and lead my own team to build products with a global impact.
+Year 3 Software Engineering student at Universiti Teknologi Malaysia (CGPA: 3.97/4.00) with strong interests in full-stack development, fintech, and game development. Averis x Monash Hackathon 2026 Champion with team leadership experience in UTMHackathon 2026, DIGITEX 2026, and CodeNection 2026. Passionate about turning real problems into impactful products, and aspiring to become an experienced software engineer who leads a team building products with a global impact.
 
 ---
 
 ## 🏆 Achievements
 
-| Result | Event | Year | Role |
+| Result | Event | Period | Role |
 |:--|:--|:-:|:--|
-| 🥇 **Champion** | Averis x Monash Hackathon | 2026 | Member |
-| 🥈 **Silver List** | DIGITEX | 2026 | Team Leader |
-| 🎯 **Top 10 Finalist** | UTMHackathon | 2026 | Team Leader |
-| 🏅 **Top 5 Finalist** | Nexus Hackathon | 2026 | Member |
+| 🥇 **Champion** | Averis x Monash Hackathon 2026 | Sep 2026 | Member |
+| 🏅 **Top 5 Finalist** | ZTE Project Nexus | Jul – Oct 2026 | Member |
+| 🥈 **Silver List** | DIGITEX 2026 | Jun 2026 | Team Leader |
+| 🎯 **Top 10 Finalist** | UTMHackathon 2026 | May 2026 | Team Leader |
 
 ---
 
@@ -51,16 +51,16 @@ Programming enthusiast who loves building solutions that make the world better. 
   <tr>
     <td width="50%" valign="top">
       <h3>HolyShip</h3>
-      <b>Champion · Averis x Monash Hackathon 2026</b>
-      <p>An end-to-end shipping document verification platform that turns incoming email into a trusted SI–BL verification workflow.</p>
+      <b>Champion · Averis x Monash Hackathon 2026 · Sep 2026</b>
+      <p>An end-to-end shipping document verification platform turning incoming Outlook emails into a trusted SI/BL verification workflow with a shared backend, web dashboard, and auditable human review.</p>
       <p><b>Role:</b> Team Member<br/>
       <b>Stack:</b> Python · Vite · TypeScript</p>
       <a href="https://github.com/Gan0117/HolyShip">View repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>EcoPal</h3>
-      <b>Silver List · DIGITEX 2026 · Top 10 Finalist · UTMHackathon 2026</b>
-      <p>A gamified personal finance app built with Flutter that turns your financial habits into a living, breathing garden.</p>
+      <b>Silver List · DIGITEX 2026 · Top 10 Finalist · UTMHackathon 2026 · May 2026</b>
+      <p>A gamified personal finance app built with Flutter that turns financial habits into a living, breathing garden; pitched one-on-one to visitors and judges at a DIGITEX booth.</p>
       <p><b>Role:</b> Team Leader<br/>
       <b>Stack:</b> Dart · Flutter · FastAPI</p>
       <a href="https://github.com/Gan0117/UTMHackathon_EcoPal">View repository →</a>
@@ -68,16 +68,34 @@ Programming enthusiast who loves building solutions that make the world better. 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>CityResponder</h3>
+      <b>Top 5 Finalist · ZTE Project Nexus · Jul – Oct 2026</b>
+      <p>A full-stack IoT emergency dispatch platform fusing smoke/heat sensors and YOLOv8 vision into calibrated fire-confidence scores, with hazard-aware A* routing, ESP32 traffic-light green corridors, React dashboards, and an immutable event-sourced audit ledger.</p>
+      <p><b>Role:</b> Team Member<br/>
+      <b>Stack:</b> FastAPI · React · TypeScript · MQTT · ESP32 · YOLOv8</p>
+      <a href="https://github.com/jiahui-1101/CityResponder">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>MouManTAI</h3>
+      <b>AI Operations Layer for Malaysian SMEs · Oct 2026</b>
+      <p>An AI operations layer turning messy multilingual Telegram, WhatsApp, and Email messages into evidence-backed order commitments using Qwen3/GLiNER on RunPod, an OR-Tools CP-SAT optimisation engine, and version-bound human approval.</p>
+      <p><b>Role:</b> Team Member<br/>
+      <b>Stack:</b> FastAPI · React · PostgreSQL · OR-Tools · Qwen3</p>
+      <a href="https://github.com/jiahui-1101/MouManTai">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>ReRoute</h3>
-      <b>CodeNection 2026 Participant</b>
-      <p>A website with one shared space that plans the trip with AI, mediates group decisions, adapts in real time when plans break, splits the bill, and remembers the trip once it's over.</p>
+      <b>CodeNection 2026 · Oct 2026</b>
+      <p>A shared group-trip space that plans trips with AI, mediates group decisions, adapts in real time when plans break, splits bills, and preserves trip memories afterwards.</p>
       <p><b>Role:</b> Team Member<br/>
       <b>Stack:</b> TypeScript · Supabase · Expo</p>
       <a href="https://github.com/Gan0117/ReRoute">View repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>TRSE-SME-Tax-Intelligence</h3>
-      <b>UMHackathon 2026</b>
+      <b>UMHackathon 2026 · May 2026</b>
       <p>An AI-powered financial compliance dashboard built specifically for the Malaysian market.</p>
       <p><b>Role:</b> Team Member<br/>
       <b>Stack:</b> Dart · C++ · Supabase</p>
@@ -90,11 +108,11 @@ Programming enthusiast who loves building solutions that make the world better. 
 
 ## 🤝 Leadership & Community
 
-**Club Member & Internship Mentor** · Airost UTM · November 2025 – Present
+**Club Member & Internship Mentor** · Airost, UTM · Nov 2025 – Present
 
-- Built an Auto-Visualizer system with AI integration and machine learning algorithms to help DF company with data analysis
-- Mentored Airost interns by reviewing their projects and giving suggestions
-- Built an internal Airost system for members to organise work and documentation
+- Built Auto-Visualizer for DF company: a full-stack AI/ML web app that detects issues in time-based graphs and summarises them into plain-language labels and reports
+- Developed the internal Airost system for members to organise projects and documentation
+- Mentored Airost Internship 2026 interns by reviewing their projects and giving suggestions
 
 ---
 
@@ -102,6 +120,7 @@ Programming enthusiast who loves building solutions that make the world better. 
 
 | Area | Tools |
 |:--|:--|
+| **AI & Agentic Tools** | Gemini Antigravity · Claude Code · Codex · Model Context Protocol (MCP) · Skill Invocation · Prompt Engineering · Subagent Orchestration · AI-Assisted Development |
 | **Languages** | Python · Dart · TypeScript · Java · C++ |
 | **Frontend** | React · Vue.js |
 | **Backend** | Python (FastAPI) · Node.js · Java |
